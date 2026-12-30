@@ -634,7 +634,7 @@ walk(d,d.body)};
 <label><input type="checkbox" data-k="hd"> High detail main view (slower)</label>
 <label><input type="checkbox" data-k="km"> ភាសាខ្មែរ (Khmer)</label>
 <label><input type="checkbox" data-k="music"> Music</label>
-<p style="margin:8px 0 0;line-height:1.6">Music: “Star Flow” by <a style="color:#ffb547" target="_blank" rel="noopener" href="https://opengameart.org/content/star-flow">Alexandr Zhelanov</a>, <a style="color:#ffb547" target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p></div></details>
+<p style="margin:8px 0 0;line-height:1.6">Music: “Star_Flow” by <a style="color:#ffb547" target="_blank" rel="noopener" href="https://opengameart.org/content/star-flow">Alexandr Zhelanov</a>, <a style="color:#ffb547" target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p></div></details>
 <style>#look{position:fixed;left:8px;top:45%;z-index:25;color:#e8eefc;font-size:11px}#look summary{cursor:pointer;background:#090d1a;border:1px solid #456;border-radius:8px;padding:6px 10px;list-style:none}#look>div{background:#090d1a;border:1px solid #456;border-radius:8px;padding:8px 10px;margin-top:4px;max-width:230px}#look label{display:block;margin:8px 0}</style>
 <script>
 window.looks={theme:false,round:false,hd:false,km:false};
@@ -664,7 +664,7 @@ KM['Music']='តន្ត្រី';
 function synth(n){master.gain.setTargetAtTime(.06,ac.currentTime,1.5);osc.forEach((o,i)=>o.frequency.setTargetAtTime(CH[n][i]*2,ac.currentTime,1.2))}
 function quiet(){master.gain.setTargetAtTime(0,ac.currentTime,.4);if(track)track.pause()}
 function play(n){scene=n;if(track){track.play().catch(()=>{});return}
-const names=['star%20flow.mp3','Star%20Flow.mp3'];
+const names=['star_flow.mp3','Star_Flow.mp3'];
 const load=k=>{if(!want)return;if(k>=names.length){synth(scene);return}
 const a=new Audio(names[k]);a.loop=true;a.volume=.35;track=a;
 a.play().catch(()=>{if(track===a&&a.error){track=null;load(k+1)}})};load(0)}
